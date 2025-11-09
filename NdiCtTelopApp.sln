@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NdiCtTelopApp", "NdiCtTelopApp\NdiCtTelopApp.csproj", "{EBBE8A37-162B-4AE2-BFDA-230C0BFD83DF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EBBE8A37-162B-4AE2-BFDA-230C0BFD83DF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EBBE8A37-162B-4AE2-BFDA-230C0BFD83DF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EBBE8A37-162B-4AE2-BFDA-230C0BFD83DF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EBBE8A37-162B-4AE2-BFDA-230C0BFD83DF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {AC83EFB4-A4D4-4362-9DC5-F05958996F9C}
+	EndGlobalSection
+EndGlobal

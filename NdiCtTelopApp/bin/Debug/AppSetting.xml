@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Setting>
+    <SendResoureName>TELOP</SendResoureName>
+
+    <IpAddr>127.0.0.1</IpAddr>
+    <PortNo>61047</PortNo>
+
+    <ChromaKey A="255" R="127" G="255" B="212"/>
+
+    <TelopSetting>
+        <Title>テスト1</Title>
+        <FolderPath>C:\Work\テロップ\ocean/</FolderPath>
+        <Xpt>0001</Xpt>
+        <RepeatOn>false</RepeatOn>
+    </TelopSetting>
+
+    <TelopSetting>
+        <Title>テスト2</Title>
+        <FolderPath>C:\Work\テロップ\iland/</FolderPath>
+        <Xpt>0002</Xpt>
+        <RepeatOn>false</RepeatOn>
+    </TelopSetting>
+
+    <TelopSetting>
+        <Title>テスト3</Title>
+        <FolderPath>C:\Work\テロップ\ocean/</FolderPath>
+        <Xpt>0003</Xpt>
+        <RepeatOn>true</RepeatOn>
+    </TelopSetting>
+
+        <TelopSetting>
+        <Title>テスト4</Title>
+        <FolderPath>C:\Work\テロップ\iland/</FolderPath>
+        <Xpt>0004</Xpt>
+        <RepeatOn>false</RepeatOn>
+    </TelopSetting>
+
+</Setting>
+
+
